@@ -6,7 +6,7 @@
 #include <MFRC522.h>
 #include <Adafruit_Fingerprint.h>
 
-// ---------------- WiFi SETTINGS -----------------
+// ---------------- WiFi SETTINGS --------------
 const char* ssid = "TIAwifi";
 const char* password = "#tia@12345";
 
